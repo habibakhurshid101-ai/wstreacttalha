@@ -1,0 +1,70 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* Container */
+.container {
+  background: #111;
+  color: #fff;
+  padding: 15px 0;
+  text-align: center;
+}
+
+/* Navbar */
+.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.nav-list li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-list li a:hover {
+  color: #00bcd4;
+}
+
+/* Main */
+main {
+  padding: 20px;
+}
+
+/* Cards */
+.card {
+  background: #f5f5f5;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+/* Images */
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin: 10px 0;
+}
+
+/* Listings Grid */
+.listing {
+  margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+}
